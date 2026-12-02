@@ -1,24 +1,6 @@
 # MediFlow – Smart Healthcare. Smoother Appointments.
 
-## Open in VS Code
 
-1. **File → Open Folder…** and choose this `MediFlow` folder. Accept the recommended extensions (Live Server, Extension Pack for Java).
-2. **Website (HTML/CSS/JS):** right-click `web/index.html` → **Open with Live Server** (or just double-click the file). Files: `web/index.html`, `web/css/styles.css`, `web/js/app.js`, `web/images/background.jpg`.
-3. **Java console app:** open the Run and Debug panel and press ▶ **MediFlow (console)** or **MediFlow (console, demo data)**. Or from the terminal:
-   ```
-   mkdir out
-   javac -d out src/*.java
-   java -cp out Main --demo
-   ```
-
-Patients are registered with a **date of birth** (`yyyy-MM-dd`); the age is calculated from it in both the website and the Java app.
-
----
-
-NIBM HDSE – Programming Data Structures and Algorithms I – Coursework 1
-Language: Java (console application) · IDE: NetBeans · No database · No external libraries · No Java Collections
-
----
 
 ## 1. System architecture and purpose of each class
 
